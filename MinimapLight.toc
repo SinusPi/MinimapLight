@@ -1,4 +1,4 @@
-## Interface: 100000
+## Interface: 120001
 ## Title: MinimapLight
 ## Author: SinusPi
 ## Notes: show a cone of light on minimap
